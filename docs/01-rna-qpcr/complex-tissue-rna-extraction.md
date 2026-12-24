@@ -55,7 +55,6 @@
 | 50× DTT Solution | `10 µL` | `99 µL`（约 `100 µL`） | 按 `20 µL / mL Buffer RLS` 加入 |
 | **预混液合计** | **`510 µL`** | **`5049 µL`** | 短暂涡旋混匀，置冰上待用 |
 
-<!-- COMPONENT_READY:
 <MasterMixCalc
   title="工作液 A：Buffer RLS + 50× DTT Solution（现配现用）"
   :default-samples="9"
@@ -66,7 +65,6 @@
   ]"
   hint="在 RNase-free 管中先加 Buffer RLS，再加 50× DTT Solution，短暂涡旋混匀后置于冰上。"
 />
--->
 
 ### 4.2 工作液 B：`DNase I` 柱上消化反应液（冰上配制，每柱 `50 µL`）
 
@@ -77,7 +75,6 @@
 | RNase-free Water | `41 µL` | `405.9 µL`（取 `410 µL`） | 冰上无酶水 |
 | **预混液合计** | **`50 µL`** | **`495 µL`（约 `500 µL`）** | 冰上待用，便于每柱分装 `50 µL` |
 
-<!-- COMPONENT_READY:
 <MasterMixCalc
   title="工作液 B：DNase I 柱上消化反应液（50 µL / 柱）"
   :default-samples="9"
@@ -89,7 +86,6 @@
   ]"
   hint="现配现用，置于冰上待柱上消化步骤加入吸附膜中央。"
 />
--->
 
 ## 5. 分步操作流程（可嵌入 `<BenchSteps />`）
 
@@ -130,7 +126,6 @@
     - *实战提示*：趁这 `5 min` 静置时间开机校准 NanoDrop，选择“核酸检测 → RNA”模式，用无酶水调零后再测一次无酶水确认校准准确。
 17. **离心收集与二次洗脱（可选）**：室温 `12,000 rpm` 离心 `2 min` 收集 RNA；若实测浓度偏低，可将第一次洗脱液吸出重新滴加回膜中央，室温再孵育 `5 min` 后离心一次。立即进入下一步 [All-in-One 反转录](/01-rna-qpcr/all-in-one-reverse-transcription) 或置 **`-80°C` 保存（安全停顿点）**。
 
-<!-- COMPONENT_READY:
 <BenchSteps
   protocol-id="01-1-complex-tissue-rna"
   title="复杂植物组织总 RNA 提取分步执行"
@@ -153,7 +148,6 @@
     { id: 'elute-3', stage: 'H. 除醇与洗脱', title: '离心洗脱并低温保存', detail: '室温 12,000 rpm 离心 2 min 收集 RNA；浓度偏低可将洗脱液回滴膜中央再孵育 5 min 离心一次。检测后 -80°C 保存。', timerSeconds: 120, timerLabel: '洗脱离心 2 min', safeStop: true }
   ]"
 />
--->
 
 ## 6. 预期结果与质控标准
 

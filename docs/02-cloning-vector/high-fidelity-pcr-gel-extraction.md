@@ -53,7 +53,6 @@
 | RNase-free Water | `20 µL` | — | 补齐至 `50 µL` |
 | **反应总体积** | **`50 µL`** | — | — |
 
-<!-- COMPONENT_READY:
 <MasterMixCalc
   title="50 µL 高保真 PCR 扩增体系（ApexHF FL）"
   :default-samples="4"
@@ -67,7 +66,6 @@
   ]"
   hint="多样本使用同一对引物时可先配无模板预混液；若扩增不同基因，请将引物也改为逐管单独加入。"
 />
--->
 
 ### PCR / 仪器运行程序（3-Step PCR 扩增）
 
@@ -103,7 +101,6 @@
 10. **空柱甩干**：将吸附柱放回空收集管，`12,000 × g` 离心 `2 min`，彻底除醇。
 11. **预热洗脱与定量**：将吸附柱移至干净 `1.5 mL` 离心管，膜中央加入 **`20–30 µL`（`60–65°C` 预热）`Eluent`**，`20–25°C` 静置 `2 min`，`12,000 × g` 离心 `2 min`（如需更高回收量，可将洗脱液二次过柱离心 `2 min`）。使用分光光度计时**以 `Eluent` 作空白校准**。产物 **`-20°C` 保存（安全停顿点）**。
 
-<!-- COMPONENT_READY:
 <BenchSteps
   protocol-id="02-1-pcr-gel-extraction"
   title="高保真 PCR 扩增与胶回收分步执行"
@@ -122,7 +119,6 @@
     { id: 'pcr-12', stage: 'D. 上柱洗涤与洗脱', title: '离心洗脱并定量保存', detail: '12,000 × g 离心 2 min（可二次过柱提升产量）；以 Eluent 校准测浓度，产物 -20°C 保存。', timerSeconds: 120, timerLabel: '洗脱离心 2 min', safeStop: true }
   ]"
 />
--->
 
 ## 6. 预期结果与质控标准
 

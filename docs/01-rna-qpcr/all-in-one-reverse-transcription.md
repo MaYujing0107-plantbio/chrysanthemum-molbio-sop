@@ -53,7 +53,6 @@
 | RNase-free Water | `14 - X µL` | 补齐至 `20 µL` | 逐管单独补齐 |
 | **反应总体积** | **`20 µL`** | — | — |
 
-<!-- COMPONENT_READY:
 <MasterMixCalc
   title="AG11728 Ver.2 All-in-One 反转录体系（20 µL）"
   :default-samples="9"
@@ -67,7 +66,6 @@
   ]"
   hint="预混液包含 2 µL gDNA Clean Mix + 4 µL 5× RT Mix（合计 6 µL/管）；按 N+1 配好分装后再逐管补齐 RNA 与无酶水至 20 µL。若样品体积一致，也可将无酶水一并预混。"
 />
--->
 
 > [!TIP]
 > **备选两步法（gDNA 残留较高时）**：先配 Step 1（`gDNA Clean Reaction Mix Ver.2` `2 µL` + `Total RNA ≤ 1 µg` + `RNase-free Water` 补齐至 `16 µL`），`42°C` 孵育 `2 min` 后置冰上；再直接加入 `4 µL 5× Evo M-MLV RT Reaction Mix Ver.2`（总体系 `20 µL`），进入下方反转录温控程序。
@@ -88,7 +86,6 @@
 4. **上机运行程序**：置 PCR 仪运行 `37°C 15 min → 85°C 5–15 sec → 4°C Hold`（全程约 `15–20 min`，请确认仪器上已设置好对应程序参数）。
 5. **取出保存与关机**：反应完成后及时取出 PCR 管，按实验室仪器规范关闭 PCR 仪；cDNA 产物置 **`-20°C` 冰箱保存（安全停顿点）**，可供后续 qPCR 使用。
 
-<!-- COMPONENT_READY:
 <BenchSteps
   protocol-id="01-2-all-in-one-rt"
   title="All-in-One 反转录分步执行"
@@ -100,7 +97,6 @@
     { id: 'rt-5', stage: 'B. 上机反应与保存', title: '规范关机并保存 cDNA', detail: '取出产物，按仪器规范关闭 PCR 仪；cDNA 产物置于 -20°C 保存备用。', safeStop: true }
   ]"
 />
--->
 
 ## 6. 预期结果与质控标准
 

@@ -48,7 +48,6 @@
 | `ddH2O` | `8.5 µL`（按 `2 µL` 模板计） | 补齐至 `25 µL` | 模板取 `1 / 2 / 3 µL` 时对应加水 `9.5 / 8.5 / 7.5 µL` |
 | **反应总体积** | **`25 µL`** | — | — |
 
-<!-- COMPONENT_READY:
 <MasterMixCalc
   title="25 µL 菌落 PCR 鉴定体系（2× T5 Super PCR Mix）"
   :default-samples="8"
@@ -63,7 +62,6 @@
   ]"
   hint="挑取菌落 PCR 前务必留存原菌液于 4°C 备用送测。"
 />
--->
 
 ### PCR / 仪器运行程序（菌落 PCR）
 
@@ -92,7 +90,6 @@
 7. **菌落 PCR 与电泳**：各取 **`1–3 µL` 菌液**作为模板（**剩余菌液立刻置 `4°C` 冰箱备用送测**），配制 `25 µL` 体系运行菌落 PCR 程序；**扩增产物可直接上样琼脂糖凝胶电泳，无需额外添加 Loading Buffer**。
 8. **阳性克隆送测**：挑选条带大小正确的阳性菌液，使用目标序列上下游引物作为测序定位引物送测序公司验证序列准确性与融合标签阅读框。
 
-<!-- COMPONENT_READY:
 <BenchSteps
   protocol-id="02-3-transformation-colony-pcr"
   title="大肠杆菌转化与菌落 PCR 分步执行"
@@ -107,7 +104,6 @@
     { id: 'tr-8', stage: 'C. 挑菌扩培与菌落 PCR', title: '菌落 PCR 鉴定与送测', detail: '取 1-3 µL 菌液配 25 µL 体系扩增（余菌 4°C 备用），产物可直接电泳无需加 Loading Buffer；阳性菌液送测核对序列与阅读框。', safeStop: true }
   ]"
 />
--->
 
 ## 6. 预期结果与质控标准
 

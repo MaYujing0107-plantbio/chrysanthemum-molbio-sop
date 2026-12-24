@@ -50,7 +50,6 @@
 | 其他酶切预混液（如 XbaI SuperCut Mix） | `/` | `10 µL` | 多酶切保持各酶切预混液体积一致 |
 | 载体质粒 DNA | `5–40 µL` | `5–40 µL` | 用量 `200 ng–5 µg`，推荐 **`1–2 µg`**（体积过少可补水） |
 
-<!-- COMPONENT_READY:
 <MasterMixCalc
   title="快速双酶切载体线性化参考体系"
   :default-samples="1"
@@ -62,7 +61,6 @@
   ]"
   hint="如仅做单酶切请将第二种酶切 Mix 忽略。DNA 体积不足时可补无酶水至合适范围。"
 />
--->
 
 ### 4.2 `10 µL` 无缝克隆同源重组体系（冰上配制，**最后加 `2× Mix`**）
 
@@ -77,7 +75,6 @@
 | `ddH2O` | 补齐至 `10 µL` | 若模板体积偏大可等比放大体系，保持 Mix 终浓度 `1×` |
 | **反应总体积** | **`10 µL`** | — |
 
-<!-- COMPONENT_READY:
 <MasterMixCalc
   title="10 µL 无缝克隆同源重组体系"
   :default-samples="2"
@@ -90,7 +87,6 @@
   ]"
   hint="加样顺序：线性化载体 → 目的片段 → ddH2O → 最后加 2× Seamless Cloning Mix。轻柔吹打混匀并瞬离后立即 50°C 反应。"
 />
--->
 
 ### 无缝克隆摩尔比用量计算公式与示例
 
@@ -118,7 +114,6 @@
 3. **冰上配制重组反应液**：按公式算好体积，在冰上**依次**加入线性化载体、插入片段、`ddH2O`，最后加入 `2× Seamless Cloning Mix`；移液器轻柔吹打混匀，低速瞬时离心至管底。
 4. **`50°C` 同源重组反应**：置于 PCR 仪或温度精确的水浴锅中，**`50°C` 反应 `15 min`**。结束后立即置冰上，进入下一步 [大肠杆菌转化与菌落 PCR](/02-cloning-vector/transformation-colony-pcr)（**停顿点**：短时置 `-20°C` 暂存）。
 
-<!-- COMPONENT_READY:
 <BenchSteps
   protocol-id="02-2-vector-seamless-cloning"
   title="载体线性化与无缝克隆分步执行"
@@ -129,7 +124,6 @@
     { id: 'cl-4', stage: 'B. 无缝克隆同源重组', title: '50°C 重组反应 15 min', detail: '置 PCR 仪或精确水浴锅 50°C 反应 15 min，结束后置冰上准备转化（或短时 -20°C 保存）。', timerSeconds: 900, timerLabel: '50°C 重组 15 min', safeStop: true }
   ]"
 />
--->
 
 ## 6. 预期结果与质控标准
 
