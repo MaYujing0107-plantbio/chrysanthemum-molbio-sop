@@ -31,9 +31,40 @@ async function renderDiagram() {
     const { default: mermaid } = await import('mermaid')
     mermaid.initialize({
       startOnLoad: false,
-      theme: isDark.value ? 'dark' : 'default',
+      theme: 'base',
       securityLevel: 'loose',
-      fontFamily: 'var(--vp-font-family-base)'
+      fontFamily: 'var(--vp-font-family-base)',
+      themeVariables: isDark.value
+        ? {
+            primaryColor: '#1a3328',
+            primaryTextColor: '#e3f2ea',
+            primaryBorderColor: '#56b98b',
+            lineColor: '#8ba89a',
+            secondaryColor: '#332b16',
+            tertiaryColor: '#1e2421',
+            clusterBkg: '#161b18',
+            clusterBorder: '#2e3d35',
+            fontSize: '13px'
+          }
+        : {
+            primaryColor: '#edf7f2',
+            primaryTextColor: '#173b2c',
+            primaryBorderColor: '#2e7d5b',
+            lineColor: '#5b7065',
+            secondaryColor: '#fdf7e7',
+            tertiaryColor: '#f5f7f6',
+            clusterBkg: '#f8faf9',
+            clusterBorder: '#cbd8d1',
+            fontSize: '13px'
+          },
+      flowchart: {
+        htmlLabels: true,
+        curve: 'basis',
+        padding: 16,
+        nodeSpacing: 32,
+        rankSpacing: 46,
+        wrappingWidth: 320
+      }
     })
     const id = `mermaid-svg-${Math.random().toString(36).slice(2, 10)}-${currentSeq}`
     const { svg } = await mermaid.render(id, decodedCode.value)
