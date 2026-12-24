@@ -36,6 +36,9 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Desensitization check
+        run: npm run check:desensitize
+
       - name: Build with VitePress
         run: npm run docs:build
 
