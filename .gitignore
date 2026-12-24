@@ -11,5 +11,6 @@ Thumbs.db
 *.local
 .env*
 
-# Local initialization notes (contains local paths & internal directory list — do not publish)
+# Local initialization & workflow notes (contain local paths & internal directory list — do not publish)
 PROJECT_INIT.md
+opencode_prompts.md
