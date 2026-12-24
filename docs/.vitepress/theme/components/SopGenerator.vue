@@ -747,7 +747,7 @@ onBeforeUnmount(() => {
               </span>
             </label>
 
-            <label class="field">
+            <label class="field span-2">
               <span class="field-label">所属模块</span>
               <select v-model="moduleDir">
                 <option v-for="option in moduleOptions" :key="option.value" :value="option.value">
@@ -1254,6 +1254,12 @@ onBeforeUnmount(() => {
   font: inherit;
   font-size: 0.9rem;
   line-height: 1.5;
+}
+
+.form-panel select {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .form-panel textarea {
