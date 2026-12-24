@@ -1,0 +1,23 @@
+{
+  "name": "chrysanthemum-molbio-sop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Medicinal Chrysanthemum Molecular Biology Lab Manual — an interactive VitePress SOP platform (Plan · Execute · Contribute).",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MaYujing0107-plantbio/chrysanthemum-molbio-sop.git"
+  },
+  "homepage": "https://mayujing0107-plantbio.github.io/chrysanthemum-molbio-sop/",
+  "author": "Yujing Ma",
+  "license": "SEE LICENSE IN LICENSE",
+  "devDependencies": {
+    "mermaid": "^13.0.0",
+    "vitepress": "^1.6.4"
+  }
+}

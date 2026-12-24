@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# VitePress build & cache
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.local
+.env*
+
+# Local initialization notes (contains local paths & internal directory list — do not publish)
+PROJECT_INIT.md

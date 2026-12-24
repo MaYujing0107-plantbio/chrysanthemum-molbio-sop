@@ -1,0 +1,35 @@
+# Dual License
+
+This repository is licensed under two separate licenses depending on content type:
+
+1. **Documentation & SOP Content** (`docs/**/*.md`, diagrams, and image assets under `docs/public/`):
+   **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**
+   - Canonical license text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+   - Summary: https://creativecommons.org/licenses/by-sa/4.0/
+
+2. **Source Code & Tooling** (Vue components, TypeScript/JavaScript configuration, CSS, workflows, and scripts under `docs/.vitepress/`, `.github/`, and `tools/`):
+   **MIT License** (see full text below)
+
+---
+
+## MIT License (Source Code & Tooling)
+
+Copyright (c) 2026 Yujing Ma
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

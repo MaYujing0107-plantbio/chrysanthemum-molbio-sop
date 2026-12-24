@@ -1,0 +1,70 @@
+name: 新实验方案投稿 (New SOP Protocol)
+description: 提交一份新的脱敏实验 SOP，或补充现有模块缺少的实验流程。
+title: "[SOP] "
+labels: ["new-protocol"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢为《药用菊花分子生物学实验手册》贡献实验方案！
+        提交前请确认内容已**严格脱敏**（不包含未发表基因名、具体引物序列、原始实验数据或个人隐私信息）。
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: 所属模块 (Module)
+      description: 请选择该 SOP 最适合归入的模块。
+      options:
+        - "01 核酸提取与表达分析 (RNA & qPCR)"
+        - "02 基因克隆与载体构建 (Cloning & Vector)"
+        - "03 蛋白定位与转录调控验证 (Regulation Assays)"
+        - "04 植物遗传转化体系 (Transformation)"
+        - "05 生物信息预测与表型统计 (Bioinfo & Stats)"
+    validations:
+      required: true
+
+  - type: input
+    id: species
+    attributes:
+      label: 适用物种 / 体系 (Species / System)
+      placeholder: 例如：药用菊花、本氏烟草、拟南芥
+    validations:
+      required: true
+
+  - type: textarea
+    id: materials
+    attributes:
+      label: 核心试剂与仪器 (Reagents & Equipment)
+      description: 已验证试剂盒或型号请注明“可替换为同类试剂”。
+      placeholder: |
+        - 试剂：...
+        - 仪器：...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 反应体系与关键步骤 (Master Mix & Key Steps)
+      description: 可填写单反应体系、温度/时间/转速及安全停顿点（Safe Stopping Points）。
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: troubleshooting
+    attributes:
+      label: 预期结果与常见踩坑 (QC & Troubleshooting)
+      placeholder: |
+        - 合格标准：...
+        - 常见问题及排查：...
+
+  - type: checkboxes
+    id: privacy-check
+    attributes:
+      label: 脱敏确认 (Desensitization Checklist)
+      options:
+        - label: 我已确认提交内容不包含未发表基因名、具体引物序列、原始测序/质控数据、订单信息或受版权保护的原版说明书。
+          required: true

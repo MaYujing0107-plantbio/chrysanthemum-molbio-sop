@@ -1,0 +1,41 @@
+name: 踩坑记录与参数优化 (Troubleshooting & Update)
+description: 反馈已有 SOP 的参数调整建议、常见失败现象或排查经验。
+title: "[Troubleshooting] "
+labels: ["troubleshooting"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎补充实验台实测踩坑经验或参数修正建议！请勿上传未发表数据、具体引物序列或包含个人隐私的截图。
+
+  - type: input
+    id: sop-page
+    attributes:
+      label: 涉及的 SOP 页面或模块 (SOP Page / Module)
+      placeholder: 例如：01-rna-qpcr / 植物总 RNA 提取
+    validations:
+      required: true
+
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 异常现象或改进点 (Issue / Proposed Improvement)
+      placeholder: 描述遇到的现象（如电泳拖带、Ct 波动大）或建议优化的参数。
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 可能原因与已验证解决方法 (Root Cause & Solution)
+      placeholder: 分享你排查成功的步骤、替代条件或注意事项。
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy-check
+    attributes:
+      label: 脱敏确认 (Desensitization Checklist)
+      options:
+        - label: 我已确认提交内容不含未发表基因/引物序列、原始样本数据或个人隐私信息。
+          required: true
