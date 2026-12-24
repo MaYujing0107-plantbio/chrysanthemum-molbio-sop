@@ -73,12 +73,21 @@ export default defineConfig({
       {
         text: '01 核酸提取与表达分析',
         collapsed: false,
-        items: [{ text: '模块概览与清单', link: '/01-rna-qpcr/' }]
+        items: [
+          { text: '模块概览与清单', link: '/01-rna-qpcr/' },
+          { text: '01-1 复杂组织总 RNA 提取与质检', link: '/01-rna-qpcr/complex-tissue-rna-extraction' },
+          { text: '01-2 All-in-One 反转录', link: '/01-rna-qpcr/all-in-one-reverse-transcription' }
+        ]
       },
       {
         text: '02 基因克隆与载体构建',
         collapsed: false,
-        items: [{ text: '模块概览与清单', link: '/02-cloning-vector/' }]
+        items: [
+          { text: '模块概览与清单', link: '/02-cloning-vector/' },
+          { text: '02-1 高保真 PCR 与胶回收', link: '/02-cloning-vector/high-fidelity-pcr-gel-extraction' },
+          { text: '02-2 载体线性化与无缝克隆', link: '/02-cloning-vector/vector-linearization-seamless-cloning' },
+          { text: '02-3 大肠杆菌转化与菌落 PCR', link: '/02-cloning-vector/transformation-colony-pcr' }
+        ]
       },
       {
         text: '03 蛋白定位与转录调控验证',

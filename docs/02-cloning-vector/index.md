@@ -6,9 +6,9 @@
 
 | 编号 | 拟收录 SOP 主题 | 拟嵌入交互组件 | 状态 |
 | :--- | :--- | :--- | :--- |
-| `02-1` | 目标基因 CDS / 启动子全长 PCR 克隆与胶回收 | `<MasterMixCalc />` + `<BenchSteps />` | 规划中 |
-| `02-2` | 常用载体构建方法（酶切连接 / 同源重组） | `<MasterMixCalc />` + `<BenchSteps />` | 规划中 |
-| `02-3` | 大肠杆菌转化、菌落 PCR 鉴定与质粒提取送测 | `<MasterMixCalc />` + `<BenchSteps />` | 规划中 |
+| `02-1` | [目的基因高保真 PCR 扩增与胶回收](/02-cloning-vector/high-fidelity-pcr-gel-extraction) | `<MasterMixCalc />` + `<BenchSteps />` | 已上线 |
+| `02-2` | [线性化载体制备与无缝克隆连接](/02-cloning-vector/vector-linearization-seamless-cloning) | `<MasterMixCalc />` ×2 + `<BenchSteps />` | 已上线 |
+| `02-3` | [大肠杆菌转化、菌落 PCR 鉴定与测序验证](/02-cloning-vector/transformation-colony-pcr) | `<MasterMixCalc />` + `<BenchSteps />` | 已上线 |
 
 ## 关键质控关注点
 

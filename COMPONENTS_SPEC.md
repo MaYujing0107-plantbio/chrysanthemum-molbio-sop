@@ -66,6 +66,7 @@ export interface MasterMixCalcProps {
    - Pooled master-mix total volume (excluding `perTubeOnly`).
 5. **一键复制配液清单** button: copies clean plain-text checklist (timestamp, `N`, overage, each reagent volume, and total) via `navigator.clipboard.writeText` with fallback and brief success feedback.
 6. **重置** button to restore default props.
+7. Multiple independent `<MasterMixCalc />` instances may be embedded on the same SOP Markdown page without sharing mutable state.
 
 ---
 
@@ -81,6 +82,8 @@ export interface MasterMixCalcProps {
 export interface BenchStepItem {
   /** Stable unique ID within this protocol */
   id: string
+  /** Optional stage/section header label, e.g., 'A. 工作区与个人准备' */
+  stage?: string
   /** Concise step title */
   title: string
   /** Actionable bench description */
@@ -109,6 +112,7 @@ export interface BenchStepsProps {
 
 1. **Bench mode toggle (`实验台大字防误触模式`)**: enlarges font size, checkbox tap target (`>= 44px`), and vertical spacing for comfortable viewing at the bench with gloves.
 2. **Progress bar & completion counter** (`已完成 X / Y 步`).
+   - Whenever a step specifies `stage` and it differs from the previous step's `stage`, render a clean stage divider subheader while maintaining continuous global step numbering and progress count.
 3. **Per-step countdown timer** (rendered when `timerSeconds > 0`):
    - Controls: Start / Pause / Reset.
    - Formatted `MM:SS` (or `HH:MM:SS` if `>= 3600s`).
@@ -146,7 +150,7 @@ export interface SopGeneratorProps {
 2. **Principle & Safe Stopping Points:** 实验原理与适用场景、Day 1 / Day 2 时间节点与停顿点。
 3. **Reagents & Equipment:** 动态增删表格行（类别 / 名称 / 规格型号 / 备注），提示“已验证方案，可替换同类试剂”。
 4. **Master Mix (Optional):** 动态增删反应体系行，可选自动输出标准 `<MasterMixCalc />` 代码块。
-5. **Bench Steps:** 动态增删步骤（标题 / 操作 / 定时秒数 / 提示 / 是否停顿点），可选自动输出标准 `<BenchSteps />` 代码块。
+5. **Bench Steps:** 动态增删步骤（阶段分组 `stage` 可选 / 标题 / 操作 / 定时秒数 / 提示 / 是否停顿点），可选自动输出标准 `<BenchSteps />` 代码块。
 6. **QC & Troubleshooting:** 预期结果与质控标准、动态增删踩坑行（现象 / 可能原因 / 排查与解决方案）。
 7. **Mandatory Desensitization Checkbox:** 确认不含未发表基因名、具体引物序列、原始数据或个人隐私；未勾选时禁用导出/跳转提交按钮。
 
@@ -177,3 +181,7 @@ app.component('SopGenerator', SopGenerator)
 3. Verify `MasterMixCalc` recalculates correctly when changing `N` and overage `%`, excludes `perTubeOnly` items from pooled volume, and copies clean text.
 4. Verify `BenchSteps` persists state across page reloads, handles timers cleanly, and exports timestamped logs.
 5. Verify `SopGenerator` enforces desensitization confirmation, outputs template-compliant Markdown, and generates valid URLs pointing to `MaYujing0107-plantbio/chrysanthemum-molbio-sop`.
+
+## Phase 2 Roadmap Note
+
+- A dedicated molar-ratio ligation / seamless cloning calculator (`<LigationCalc />`) is planned for Phase 2 and is intentionally out of scope for Phase 1.
