@@ -9,6 +9,7 @@ export default defineConfig({
   cleanUrls: false,
 
   head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/chrysanthemum-molbio-sop/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#38654B' }],
     ['meta', { property: 'og:site_name', content: 'ChrysoLab' }],
     ['meta', { property: 'og:title', content: 'ChrysoLab — 药用菊花分子生物学实验手记' }],
@@ -35,6 +36,11 @@ export default defineConfig({
 
   themeConfig: {
     siteTitle: 'ChrysoLab',
+    logo: {
+      light: '/logo-light.svg',
+      dark: '/logo-dark.svg',
+      alt: 'ChrysoLab'
+    },
 
     search: {
       provider: 'local',

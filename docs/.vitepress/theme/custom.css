@@ -44,6 +44,35 @@
   color: var(--vp-c-text-1);
 }
 
+/* Responsive Hero typography: single-line on desktop, balanced wrap on mobile */
+.VPHero .text,
+.VPHero .tagline {
+  text-wrap: balance;
+}
+
+@media (min-width: 960px) {
+  .VPHero .main {
+    max-width: 100%;
+  }
+
+  .VPHero .name,
+  .VPHero .text,
+  .VPHero .tagline {
+    max-width: none;
+  }
+
+  .VPHero .text {
+    white-space: nowrap;
+    font-size: clamp(2rem, 3.4vw, 3.1rem);
+    line-height: 1.25;
+  }
+
+  .VPHero .tagline {
+    white-space: nowrap;
+    font-size: clamp(1.05rem, 1.55vw, 1.35rem);
+  }
+}
+
 .sop-badge {
   display: inline-block;
   padding: 0.12rem 0.5rem;
