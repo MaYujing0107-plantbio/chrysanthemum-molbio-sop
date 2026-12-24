@@ -2,9 +2,9 @@
 layout: home
 
 hero:
-  name: 药用菊花分子生物学实验手册
-  text: 活体实验台 SOP 站点
-  tagline: 面向课题组传承与可重复性研究的标准化方案库 — Plan · Execute · Contribute
+  name: ChrysoLab
+  text: 药用菊花分子生物学实验手记
+  tagline: Plant Molecular Biology Workbench · Plan · Execute · Contribute
   actions:
     - theme: brand
       text: 开始查阅 SOP
@@ -91,14 +91,14 @@ flowchart TB
     D4 -.-> M
     S3 ~~~ S4
 
-    classDef core fill:#e8f5ee,stroke:#2e7d5b,stroke-width:2px,color:#173b2c
+    classDef core fill:#f3f6ef,stroke:#38654b,stroke-width:2px,color:#264b37
     classDef ext fill:#fdf7e7,stroke:#c59b27,stroke-width:1.5px,stroke-dasharray:5 4,color:#5c4508
-    classDef goal fill:#2e7d5b,stroke:#1d533c,stroke-width:2px,color:#ffffff
+    classDef goal fill:#38654b,stroke:#264b37,stroke-width:2px,color:#ffffff
 ```
 
 > **图例说明**：<span class="sop-badge">实线绿色</span> 为本手册已收录或规划中的课题组实战 SOP（标注模块 `01–05`）；<span class="sop-badge sop-badge--gold">虚线金色</span> 为参考《园艺研究》（*Horticulture Research*）等高水平园艺基因功能研究论文补全的进阶机制实验，供读者搭建完整课题设计，并欢迎通过 [在线投稿](/contribute) 共同补充对应 SOP。
 
-### 实验组合参考指南（《园艺研究》常用研究范式）
+### 实验组合参考指南
 
 | 研究目标 / 阶段 | 推荐核心实验组合 | 进阶加分证据（参考《园艺研究》范式） |
 | :--- | :--- | :--- |

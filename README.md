@@ -1,21 +1,21 @@
-# Medicinal Chrysanthemum Molecular Biology Lab Manual
+# ChrysoLab
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-2e7d5b?logo=githubpages&logoColor=white)](https://mayujing0107-plantbio.github.io/chrysanthemum-molbio-sop/)
+[![Live Site](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-38654B?logo=githubpages&logoColor=white)](https://mayujing0107-plantbio.github.io/chrysanthemum-molbio-sop/)
 [![Deploy Status](https://github.com/MaYujing0107-plantbio/chrysanthemum-molbio-sop/actions/workflows/deploy.yml/badge.svg)](https://github.com/MaYujing0107-plantbio/chrysanthemum-molbio-sop/actions/workflows/deploy.yml)
 [![License: CC BY-SA 4.0 & MIT](https://img.shields.io/badge/License-CC%20BY--SA%204.0%20%7C%20MIT-c99700)](./LICENSE)
 
-> **药用菊花分子生物学实验手册** — An open, living wet-lab SOP platform built with **VitePress (Vue 3 + TypeScript)** for reproducible plant molecular biology workflows and seamless lab knowledge transfer.
+> **ChrysoLab — Plant Molecular Biology Workbench**（药用菊花分子生物学实验手记）— Built with **VitePress (Vue 3 + TypeScript)** around **Plan · Execute · Contribute**.
 
 - **Live Documentation Site:** https://mayujing0107-plantbio.github.io/chrysanthemum-molbio-sop/
 - **Repository:** https://github.com/MaYujing0107-plantbio/chrysanthemum-molbio-sop
 
 ---
 
-## Overview / 项目简介
+## Overview / 项目理念
 
-This repository transforms scattered bench notes into a structured, searchable, and interactive laboratory manual tailored for **medicinal chrysanthemum (*Chrysanthemum morifolium*)** research. All protocols are written in Chinese to minimize long-term maintenance friction for lab members, while the repository front door and About page are presented in English for international academic communication.
+ChrysoLab originated from molecular biology research on medicinal chrysanthemums. It aims to transform practical research experience into standardized, reproducible, and continuously evolving digital experimental workflows, fostering knowledge transfer within laboratories and open scientific collaboration.
 
-本项目将零散的实验记录升级为可检索、可交互、可传承的**活体实验台 SOP 站点**。正文采用纯中文便于课题组持续维护，同时提供英文 `README` 与 `About` 页面用于学术展示与交流。所有公开内容均经过严格脱敏处理，不含未发表基因、引物序列或原始实验数据。
+ChrysoLab 起源于药用菊花分子生物学研究实践，旨在将科研经验转化为标准化、可复现、可持续迭代的数字实验流程，促进实验室知识传承与开放科研协作。所有公开内容均经过严格脱敏处理，不含未发表基因、引物序列或原始实验数据。
 
 ---
 
@@ -80,9 +80,9 @@ flowchart TB
     D4 -.-> M
     S3 ~~~ S4
 
-    classDef core fill:#e8f5ee,stroke:#2e7d5b,stroke-width:2px,color:#173b2c
+    classDef core fill:#f3f6ef,stroke:#38654b,stroke-width:2px,color:#264b37
     classDef ext fill:#fdf7e7,stroke:#c59b27,stroke-width:1.5px,stroke-dasharray:5 4,color:#5c4508
-    classDef goal fill:#2e7d5b,stroke:#1d533c,stroke-width:2px,color:#ffffff
+    classDef goal fill:#38654b,stroke:#264b37,stroke-width:2px,color:#ffffff
 ```
 
 > **Legend:** **Solid green** boxes denote core or planned bench SOPs in this manual (`Modules 01–05`). **Dashed gold** boxes denote extended mechanistic assays synthesized from *Horticulture Research* gene-function studies to guide broader experimental design—community contributions via `/contribute` are welcome.

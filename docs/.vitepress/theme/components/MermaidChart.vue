@@ -36,25 +36,25 @@ async function renderDiagram() {
       fontFamily: 'var(--vp-font-family-base)',
       themeVariables: isDark.value
         ? {
-            primaryColor: '#1a3328',
+            primaryColor: '#1a2d23',
             primaryTextColor: '#e3f2ea',
-            primaryBorderColor: '#56b98b',
-            lineColor: '#8ba89a',
+            primaryBorderColor: '#87a88d',
+            lineColor: '#87a88d',
             secondaryColor: '#332b16',
             tertiaryColor: '#1e2421',
-            clusterBkg: '#161b18',
-            clusterBorder: '#2e3d35',
+            clusterBkg: '#161f1a',
+            clusterBorder: '#2e4035',
             fontSize: '13px'
           }
         : {
-            primaryColor: '#edf7f2',
-            primaryTextColor: '#173b2c',
-            primaryBorderColor: '#2e7d5b',
+            primaryColor: '#f3f6ef',
+            primaryTextColor: '#264b37',
+            primaryBorderColor: '#38654b',
             lineColor: '#5b7065',
             secondaryColor: '#fdf7e7',
-            tertiaryColor: '#f5f7f6',
-            clusterBkg: '#f8faf9',
-            clusterBorder: '#cbd8d1',
+            tertiaryColor: '#f3f6ef',
+            clusterBkg: '#f3f6ef',
+            clusterBorder: '#c9d7cb',
             fontSize: '13px'
           },
       flowchart: {

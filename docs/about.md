@@ -1,6 +1,12 @@
-# About This Project
+# About ChrysoLab
 
-> **Medicinal Chrysanthemum Molecular Biology Lab Manual** (`chrysanthemum-molbio-sop`) is an open, living wet-lab SOP platform initiated and maintained by **Yujing Ma** to standardize experimental workflows and preserve hands-on bench knowledge in plant molecular biology.
+> **ChrysoLab** — *Plant Molecular Biology Workbench*（药用菊花分子生物学实验手记），由 **Yujing Ma** 发起并维护，保留 **Plan · Execute · Contribute** 核心协作理念。
+
+## 项目理念 / Mission
+
+ChrysoLab 起源于药用菊花分子生物学研究实践，旨在将科研经验转化为标准化、可复现、可持续迭代的数字实验流程，促进实验室知识传承与开放科研协作。
+
+ChrysoLab originated from molecular biology research on medicinal chrysanthemums. It aims to transform practical research experience into standardized, reproducible, and continuously evolving digital experimental workflows, fostering knowledge transfer within laboratories and open scientific collaboration.
 
 ## Motivation
 
@@ -15,7 +21,7 @@ This project addresses that gap by turning tacit lab knowledge into a **searchab
 
 ## Core Design: Plan → Execute → Contribute
 
-| Stage | Planned Component | Goal |
+| Stage | Interactive Component | Goal |
 | :--- | :--- | :--- |
 | **Plan** | `<MasterMixCalc />` | Scale reaction master mixes in real time by sample count `N` and overage percentage, with one-click clipboard copy. |
 | **Execute** | `<BenchSteps />` | High-contrast checklist for gloved bench use, embedded incubation/centrifugation timers, `localStorage` state recovery, and timestamped log export. |

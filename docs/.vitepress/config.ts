@@ -2,14 +2,18 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '药用菊花分子生物学实验手册',
-  description: '药用菊花分子生物学活体实验台 SOP 站点 — Plan · Execute · Contribute',
+  title: 'ChrysoLab',
+  description: 'ChrysoLab — 药用菊花分子生物学实验手记（Plant Molecular Biology Workbench）· Plan · Execute · Contribute',
   base: '/chrysanthemum-molbio-sop/',
   lastUpdated: true,
   cleanUrls: false,
 
   head: [
-    ['meta', { name: 'theme-color', content: '#2e7d5b' }]
+    ['meta', { name: 'theme-color', content: '#38654B' }],
+    ['meta', { property: 'og:site_name', content: 'ChrysoLab' }],
+    ['meta', { property: 'og:title', content: 'ChrysoLab — 药用菊花分子生物学实验手记' }],
+    ['meta', { property: 'og:description', content: 'Plant Molecular Biology Workbench · Plan · Execute · Contribute' }],
+    ['meta', { property: 'og:type', content: 'website' }]
   ],
 
   markdown: {
@@ -30,7 +34,7 @@ export default defineConfig({
   },
 
   themeConfig: {
-    siteTitle: '药用菊花实验手册',
+    siteTitle: 'ChrysoLab',
 
     search: {
       provider: 'local',
