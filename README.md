@@ -103,10 +103,10 @@ flowchart TB
 
 | # | Module | Scope | Status | Docs |
 | :--- | :--- | :--- | :--- | :--- |
-| `01` | 核酸提取与表达分析 (RNA & qPCR) | Plant RNA extraction, QC, cDNA synthesis, qPCR setup & analysis | 2 SOPs live | [docs/01-rna-qpcr/](./docs/01-rna-qpcr/index.md) |
+| `01` | 核酸提取与表达分析 (RNA & qPCR) | Plant RNA extraction, QC, cDNA synthesis, qPCR setup & analysis | 3 SOPs live (complete) | [docs/01-rna-qpcr/](./docs/01-rna-qpcr/index.md) |
 | `02` | 基因克隆与载体构建 (Cloning & Vector) | CDS/promoter cloning, vector assembly, colony PCR & verification | 3 SOPs live | [docs/02-cloning-vector/](./docs/02-cloning-vector/index.md) |
-| `03` | 蛋白定位与转录调控验证 (Regulation Assays) | Tobacco transient localization, Dual-LUC, Y1H, yeast transactivation | Planned | [docs/03-regulation-assays/](./docs/03-regulation-assays/index.md) |
-| `04` | 植物遗传转化体系 (Transformation) | *Arabidopsis* floral dip & *Chrysanthemum* genetic transformation | Planned | [docs/04-transformation/](./docs/04-transformation/index.md) |
+| `03` | 蛋白定位与转录调控验证 (Regulation Assays) | Tobacco transient localization, Dual-LUC, Y1H, yeast transactivation | 1 SOP live | [docs/03-regulation-assays/](./docs/03-regulation-assays/index.md) |
+| `04` | 植物遗传转化体系 (Transformation) | *Arabidopsis* floral dip & *Chrysanthemum* genetic transformation | 1 SOP live | [docs/04-transformation/](./docs/04-transformation/index.md) |
 | `05` | 生物信息预测与表型统计 (Bioinfo & Stats) | Cis-element / TF prediction, phenotyping standards & statistical plotting | Planned | [docs/05-bioinfo-stats/](./docs/05-bioinfo-stats/index.md) |
 
 ---

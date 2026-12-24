@@ -6,7 +6,7 @@
 
 | 编号 | 拟收录 SOP 主题 | 拟嵌入交互组件 | 状态 |
 | :--- | :--- | :--- | :--- |
-| `03-1` | 本氏烟草叶片瞬时转化与亚细胞定位观察 | `<MasterMixCalc />` + `<BenchSteps />` | 规划中 |
+| `03-1` | [本氏烟草叶片瞬时转化与亚细胞定位观察](/03-regulation-assays/subcellular-localization) | `<MasterMixCalc />` + `<BenchSteps />` | 已上线 |
 | `03-2` | 双荧光素酶报告基因实验（Dual-LUC） | `<MasterMixCalc />` + `<BenchSteps />` | 规划中 |
 | `03-3` | 酵母单杂交实验（Y1H） | `<BenchSteps />` | 规划中 |
 | `03-4` | 酵母转录激活活性验证 | `<BenchSteps />` | 规划中 |

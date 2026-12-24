@@ -76,7 +76,8 @@ export default defineConfig({
         items: [
           { text: '模块概览与清单', link: '/01-rna-qpcr/' },
           { text: '01-1 复杂组织总 RNA 提取与质检', link: '/01-rna-qpcr/complex-tissue-rna-extraction' },
-          { text: '01-2 All-in-One 反转录', link: '/01-rna-qpcr/all-in-one-reverse-transcription' }
+          { text: '01-2 All-in-One 反转录', link: '/01-rna-qpcr/all-in-one-reverse-transcription' },
+          { text: '01-3 qPCR 体系与数据分析', link: '/01-rna-qpcr/qpcr-analysis' }
         ]
       },
       {
@@ -92,12 +93,18 @@ export default defineConfig({
       {
         text: '03 蛋白定位与转录调控验证',
         collapsed: false,
-        items: [{ text: '模块概览与清单', link: '/03-regulation-assays/' }]
+        items: [
+          { text: '模块概览与清单', link: '/03-regulation-assays/' },
+          { text: '03-1 亚细胞定位观察', link: '/03-regulation-assays/subcellular-localization' }
+        ]
       },
       {
         text: '04 植物遗传转化体系',
         collapsed: false,
-        items: [{ text: '模块概览与清单', link: '/04-transformation/' }]
+        items: [
+          { text: '模块概览与清单', link: '/04-transformation/' },
+          { text: '04-2 菊花遗传转化体系', link: '/04-transformation/chrysanthemum-transformation' }
+        ]
       },
       {
         text: '05 生物信息预测与表型统计',

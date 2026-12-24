@@ -8,7 +8,7 @@
 | :--- | :--- | :--- | :--- |
 | `01-1` | [复杂植物组织总 RNA 提取与质量检测](/01-rna-qpcr/complex-tissue-rna-extraction)（含高多糖/多酚前处理要点） | `<MasterMixCalc />` ×2 + `<BenchSteps />` | 已上线 |
 | `01-2` | [gDNA 去除与 cDNA 第一链合成（All-in-One 反转录）](/01-rna-qpcr/all-in-one-reverse-transcription) | `<MasterMixCalc />` + `<BenchSteps />` | 已上线 |
-| `01-3` | 实时荧光定量 PCR（qPCR）体系配制、运行与数据分析 | `<MasterMixCalc />` + `<BenchSteps />` | 规划中 |
+| `01-3` | [实时荧光定量 PCR（qPCR）体系配制、运行与数据分析](/01-rna-qpcr/qpcr-analysis) | `<MasterMixCalc />` + `<BenchSteps />` | 已上线 |
 
 ## 关键质控关注点
 

@@ -7,7 +7,7 @@
 | 编号 | 拟收录 SOP 主题 | 拟嵌入交互组件 | 状态 |
 | :--- | :--- | :--- | :--- |
 | `04-1` | 拟南芥花序侵染法（Floral Dip）遗传转化与抗性筛选 | `<BenchSteps />` | 规划中 |
-| `04-2` | 药用菊花农杆菌介导遗传转化与再生筛选体系 | `<BenchSteps />` | 规划中 |
+| `04-2` | [药用菊花农杆菌介导遗传转化与再生筛选体系](/04-transformation/chrysanthemum-transformation) | `<MasterMixCalc />` + `<BenchSteps />` | 已上线 |
 | `04-3` | 转基因株系分子鉴定（DNA/RNA 水平）规范 | `<MasterMixCalc />` + `<BenchSteps />` | 规划中 |
 
 ## 关键质控关注点

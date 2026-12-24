@@ -110,10 +110,10 @@ flowchart TB
 
 | 模块编号 | 模块主题 | 核心覆盖内容 | 当前状态 |
 | :--- | :--- | :--- | :--- |
-| `01` | [核酸提取与表达分析](/01-rna-qpcr/) | 植物总 RNA 提取与质检、cDNA 合成、qPCR 体系与数据分析 | <span class="sop-badge">已上线 2 篇 · 持续扩充</span> |
+| `01` | [核酸提取与表达分析](/01-rna-qpcr/) | 植物总 RNA 提取与质检、cDNA 合成、qPCR 体系与数据分析 | <span class="sop-badge">已上线 3 篇 · 模块完备</span> |
 | `02` | [基因克隆与载体构建](/02-cloning-vector/) | CDS/启动子全长克隆、载体组装方法、菌检与测序验证 | <span class="sop-badge">已上线 3 篇 · 模块完备</span> |
-| `03` | [蛋白定位与转录调控验证](/03-regulation-assays/) | 烟草瞬时转化与亚细胞定位、Dual-LUC、酵母单杂（Y1H）、转录激活验证 | <span class="sop-badge sop-badge--gold">大纲就绪 · 待填充</span> |
-| `04` | [植物遗传转化体系](/04-transformation/) | 拟南芥花序侵染与筛选、菊花遗传转化体系流程 | <span class="sop-badge sop-badge--gold">大纲就绪 · 待填充</span> |
+| `03` | [蛋白定位与转录调控验证](/03-regulation-assays/) | 烟草瞬时转化与亚细胞定位、Dual-LUC、酵母单杂（Y1H）、转录激活验证 | <span class="sop-badge">已上线 1 篇 · 持续扩充</span> |
+| `04` | [植物遗传转化体系](/04-transformation/) | 拟南芥花序侵染与筛选、菊花遗传转化体系流程 | <span class="sop-badge">已上线 1 篇 · 持续扩充</span> |
 | `05` | [生物信息预测与表型统计](/05-bioinfo-stats/) | 启动子顺式元件与 TF 调控预测、表型测定与统计作图规范 | <span class="sop-badge sop-badge--gold">大纲就绪 · 待填充</span> |
 
 ## 可重复性与脱敏规范
